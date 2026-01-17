@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE note SYSTEM "5.dtd">
+<cataleg_musica>
+
+    <llista_artistes>
+        <artista id="artista1">
+            <nom>Queen</nom>
+            <pais>Regne Unit</pais>
+            <genere>Rock</genere>
+        </artista>
+        <artista id="artista2">
+            <nom>Adele</nom>
+            <pais>Regne Unit</pais>
+            <genere>Pop</genere>
+        </artista>
+        <artista id="artista3">
+            <nom>Daft Punk</nom>
+            <pais>França</pais>
+            <genere>Electrònica</genere>
+        </artista>
+    </llista_artistes>
+
+    <llista_albumes>
+        <album id="album1">
+            <titol>A Night at the Opera</titol>
+            <any>1975</any>
+            <artistes>
+                <artista_ref ref="artista1"/>
+                <artista_ref ref="artista2"/>
+                <artista_ref ref="artista3"/>
+            </artistes>
+        </album>
+        <album id="album2">
+            <titol>25</titol>
+            <any>2015</any>
+            <artistes>
+                <artista_ref ref="artista1"/>
+                <artista_ref ref="artista2"/>
+                <artista_ref ref="artista3"/>
+            </artistes>
+        </album>
+        <album id="album3">
+            <titol>Random Access Memories</titol>
+            <any>2013</any>
+            <artistes>
+                <artista_ref ref="artista1"/>
+                <artista_ref ref="artista2"/>
+                <artista_ref ref="artista3"/>
+            </artistes>
+        </album>
+    </llista_albumes>
+
+    <llista_recomanacions_albumes>
+        <recomanacio ref="album1"/>
+        <recomanacio ref="album2"/>
+        <recomanacio ref="album3"/>
+    </llista_recomanacions_albumes>
+
+</cataleg_musica>

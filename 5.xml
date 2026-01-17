@@ -4,14 +4,14 @@
 
     <llista_artistes>
         <artista id="artista1">
-            <nom>Queen</nom>
+            <nom>Redhotchillypepper</nom>
             <pais>Regne Unit</pais>
             <genere>Rock</genere>
         </artista>
         <artista id="artista2">
-            <nom>Adele</nom>
-            <pais>Regne Unit</pais>
-            <genere>Pop</genere>
+            <nom>DK SUMMIT</nom>
+            <pais>Japon</pais>
+            <genere>Electrònica</genere>
         </artista>
         <artista id="artista3">
             <nom>Daft Punk</nom>
@@ -22,8 +22,8 @@
 
     <llista_albumes>
         <album id="album1">
-            <titol>A Night at the Opera</titol>
-            <any>1975</any>
+            <titol>Deep sea</titol>
+            <any>2026</any>
             <artistes>
                 <artista_ref ref="artista1"/>
                 <artista_ref ref="artista2"/>
@@ -31,8 +31,8 @@
             </artistes>
         </album>
         <album id="album2">
-            <titol>25</titol>
-            <any>2015</any>
+            <titol>Theater</titol>
+            <any>2022</any>
             <artistes>
                 <artista_ref ref="artista1"/>
                 <artista_ref ref="artista2"/>
@@ -40,8 +40,8 @@
             </artistes>
         </album>
         <album id="album3">
-            <titol>Random Access Memories</titol>
-            <any>2013</any>
+            <titol>Hero's villains</titol>
+            <any>2022</any>
             <artistes>
                 <artista_ref ref="artista1"/>
                 <artista_ref ref="artista2"/>

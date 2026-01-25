@@ -1,0 +1,74 @@
+{
+  "pokemons": [
+      {
+        "id": 1,
+        "nom": "Reshiram",
+        "tipus": ["Drac", "Foc"],
+        "pes": {
+          "valor": 330,
+          "unitat": "kg"
+        },
+        "altura": {
+          "valor": 3.2,
+          "unitat": "m"
+        },
+        "estadistiques": {
+          "velocitat": 90,
+          "fortalesa": 120,
+          "precisio": 95,
+          "resistencia": 100
+        },
+        "moviments": [
+          {
+            "nom": "Blue Flare",
+            "descripcio": "Atac de foc extremadament potent.",
+            "potencia": 130,
+            "contacte": false
+          },
+          {
+            "nom": "Dragon Pulse",
+            "descripcio": "Onada d'energia drac.",
+            "potencia": 85,
+            "contacte": false
+          }
+        ],
+        "imatge": "https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/643.png",
+        "evolucions": null
+      },
+      {
+        "id": 2,
+        "nom": "Kabutops",
+        "tipus": ["Roca", "Aigua"],
+        "pes": {
+          "valor": 40.5,
+          "unitat": "kg"
+        },
+        "altura": {
+          "valor": 1.3,
+          "unitat": "m"
+        },
+        "estadistiques": {
+          "velocitat": 80,
+          "fortalesa": 115,
+          "precisio": 85,
+          "resistencia": 70
+        },
+        "moviments": [
+          {
+            "nom": "Stone Edge",
+            "descripcio": "Llança pedres afilades a l'enemic.",
+            "potencia": 100,
+            "contacte": false
+          },
+          {
+            "nom": "Aqua Jet",
+            "descripcio": "Atac ràpid envoltat d'aigua.",
+            "potencia": 40,
+            "contacte": true
+          }
+        ],
+        "imatge": "https://img.pokemondb.net/artwork/large/kabutops.jpg",
+        "evolucions": null
+      }
+    ]
+  }
